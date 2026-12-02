@@ -2,7 +2,7 @@
 
 Dino Škrgić and Dejan Stojkovic, Department of Physics, University at Buffalo, SUNY
 
-Placeholder for arXiv and journal, once accepted (fingers crossed)! 
+Placeholder for arXiv and journal
 
 This repository holds the LaTeX source of the paper and the code and data that reproduce every figure and number in it.
 
